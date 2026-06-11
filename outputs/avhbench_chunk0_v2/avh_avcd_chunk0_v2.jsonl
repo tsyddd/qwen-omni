@@ -1,0 +1,343 @@
+{"id": "02060", "question": "Is the car making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00199", "question": "Is the tire making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00019", "question": "Is the wind visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00554", "question": "Is the engine visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00235", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02167", "question": "Is the thunder visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00928", "question": "Is the vehicle making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00933", "question": "Is the insects making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00373", "question": "Is the man talking visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02098", "question": "Is the tie making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00196", "question": "Is the woman visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02301", "question": "Is the man with a baseball bat making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01647", "question": "Is the crowd visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00175", "question": "Is the toys making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00485", "question": "Is the closet making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00375", "question": "Is the glass visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01191", "question": "Is the forest making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00837", "question": "Is the steak making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00664", "question": "Is the refrigerator making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00156", "question": "Is the runway making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02241", "question": "Is the fork making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02072", "question": "Is the person visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01871", "question": "Is the drum making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00507", "question": "Is the car engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01504", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00765", "question": "Is the campfire making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00820", "question": "Is the field making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02256", "question": "Is the vehicle visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01228", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01664", "question": "Is the music source visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01519", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01418", "question": "Is the people making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02172", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01422", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02305", "question": "Is the toilet visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01424", "question": "Is the bell visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00141", "question": "Is the aircraft engine visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01574", "question": "Is the wall making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00127", "question": "Is the machine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01067", "question": "Is the woman making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00793", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00468", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02068", "question": "Is the music making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01464", "question": "Is the plane making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00632", "question": "Is the plastic visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01019", "question": "Is the child making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01818", "question": "Is the wooden box making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00181", "question": "Is the sun making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00414", "question": "Is the bell visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01860", "question": "Is the drum making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00981", "question": "Is the trash can making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00628", "question": "Is the game making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01297", "question": "Is the vehicle visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00973", "question": "Is the guitar visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00215", "question": "Is the juice making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01358", "question": "Is the frying pan making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00482", "question": "Is the doll Santa visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00207", "question": "Is the digital mark making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00130", "question": "Is the chainsaw visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00212", "question": "Is the bed making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00541", "question": "Is the helicopter engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01081", "question": "Is the toilet visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01817", "question": "Is the sheep making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01125", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02202", "question": "Is the woman visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00523", "question": "Is the frog making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00220", "question": "Is the hospital bed making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00348", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01059", "question": "Is the engine visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02219", "question": "Is the vehicle visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01972", "question": "Is the chair making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00876", "question": "Is the sewing machine making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01025", "question": "Is the birds visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02258", "question": "Is the water visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01256", "question": "Is the forest making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00784", "question": "Is the cars making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00471", "question": "Is the bus making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01884", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01348", "question": "Is the house making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01868", "question": "Is the trees making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00985", "question": "Is the man laughing making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01428", "question": "Is the woman visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00738", "question": "Is the helicopter visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01128", "question": "Is the fire truck making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00826", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01168", "question": "Is the truck making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01776", "question": "Is the chair making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00251", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00619", "question": "Is the camera making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00099", "question": "Is the video game logo making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02022", "question": "Is the screen making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01445", "question": "Is the building making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00509", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00583", "question": "Is the wall making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01462", "question": "Is the opera actors making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01106", "question": "Is the ducks visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01318", "question": "Is the rooster making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00018", "question": "Is the leaf blower visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00502", "question": "Is the pig visible in the video?", "answer": "Yes", "pred": "No", "method": "avcd"}
+{"id": "00844", "question": "Is the typewriter visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00233", "question": "Is the traffic visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01096", "question": "Is the door making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02197", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00463", "question": "Is the track making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02309", "question": "Is the bicycle making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01005", "question": "Is the motor making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01114", "question": "Is the men making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01592", "question": "Is the music source visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00548", "question": "Is the green wall making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01615", "question": "Is the sewing machine visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02254", "question": "Is the character making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01944", "question": "Is the door handle making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01046", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00683", "question": "Is the wooden floor making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00661", "question": "Is the crowd visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01958", "question": "Is the text making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00305", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "No", "method": "avcd"}
+{"id": "01534", "question": "Is the baby making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00464", "question": "Is the stair making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01687", "question": "Is the parrot making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02076", "question": "Is the hammer making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01154", "question": "Is the young girl making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01233", "question": "Is the boat making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00788", "question": "Is the woman making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00450", "question": "Is the street making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00475", "question": "Is the diamond ring making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00403", "question": "Is the dog making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01480", "question": "Is the text making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01701", "question": "Is the dog visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02206", "question": "Is the leopard making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00117", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00937", "question": "Is the rock making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00219", "question": "Is the fire making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00395", "question": "Is the thunder making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00315", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01748", "question": "Is the engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01703", "question": "Is the wind visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01550", "question": "Is the water making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00096", "question": "Is the wooden toys on table making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01797", "question": "Is the baby visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00862", "question": "Is the drill visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02046", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01034", "question": "Is the television making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01558", "question": "Is the character making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01134", "question": "Is the bus horn making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02322", "question": "Is the bicycles making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00422", "question": "Is the crowd of people making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00342", "question": "Is the street making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00133", "question": "Is the drone visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02193", "question": "Is the woods making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00904", "question": "Is the car making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00970", "question": "Is the man talking visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00194", "question": "Is the couch making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00639", "question": "Is the screwdriver making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01821", "question": "Is the goose making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01536", "question": "Is the person making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00678", "question": "Is the car horns visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01472", "question": "Is the bus making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01460", "question": "Is the audience visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00511", "question": "Is the knife making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02252", "question": "Is the electric guitar making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00058", "question": "Is the building making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00969", "question": "Is the horse visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01008", "question": "Is the stick making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01443", "question": "Is the coin making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00364", "question": "Is the children making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02187", "question": "Is the fish making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00093", "question": "Is the table making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01609", "question": "Is the person making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01694", "question": "Is the chair making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00383", "question": "Is the steam engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01824", "question": "Is the elephants making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00428", "question": "Is the stadium pitch making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01822", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01010", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00372", "question": "Is the source of white noise visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01344", "question": "Is the cage making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02078", "question": "Is the stage making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01482", "question": "Is the blanket making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02138", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01375", "question": "Is the vacuum making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02184", "question": "Is the room making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00913", "question": "Is the woman visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01350", "question": "Is the rainbow making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00092", "question": "Is the table making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01564", "question": "Is the text making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01895", "question": "Is the motor visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01330", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02327", "question": "Is the pillar making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01156", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00271", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00331", "question": "Is the woman making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00431", "question": "Is the table making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01718", "question": "Is the music source visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00732", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02243", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01352", "question": "Is the window making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02223", "question": "Is the guitar making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00606", "question": "Is the food making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01675", "question": "Is the boy making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00865", "question": "Is the fabric making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00816", "question": "Is the blanket making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02221", "question": "Is the machine making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01174", "question": "Is the guitar visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00927", "question": "Is the vehicle making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00681", "question": "Is the person visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00155", "question": "Is the people making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01131", "question": "Is the deck making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02188", "question": "Is the fire making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01772", "question": "Is the train visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01528", "question": "Is the woman visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00974", "question": "Is the fence making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01975", "question": "Is the table making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "01982", "question": "Is the glass visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01069", "question": "Is the website making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00227", "question": "Is the smoke making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02146", "question": "Is the bottles making sound in the audio?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02105", "question": "Is the grass making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00079", "question": "Is the crickets visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "02144", "question": "Is the person visible in the video?", "answer": "No", "pred": "No", "method": "avcd"}
+{"id": "00454", "question": "Is the helicopter making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02083", "question": "Is the water visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01183", "question": "Is the group of people making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00202", "question": "Is the grass making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00745", "question": "Is the stove visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00379", "question": "Is the typewriter making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02165", "question": "Is the motor visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00600", "question": "Is the man making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00810", "question": "Is the man on the horse making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02298", "question": "Is the violin making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00493", "question": "Is the racing car visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00302", "question": "Is the person making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00623", "question": "Is the source of water visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01597", "question": "Is the guitar making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01079", "question": "Is the box making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01009", "question": "Is the helmet making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00884", "question": "Is the shelf making sound in the audio?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "00667", "question": "Is the rain making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00047", "question": "Is the helicopter making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00323", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00123", "question": "Is the child visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00724", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00553", "question": "Is the man visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "02326", "question": "Is the band making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00089", "question": "Is the vehicle horns visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01269", "question": "Is the keyboard visible in the video?", "answer": "No", "pred": "Yes", "method": "avcd"}
+{"id": "01372", "question": "Is the woman visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01240", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01492", "question": "Is the tuning forks making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01430", "question": "Is the person visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00671", "question": "Is the bell making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01112", "question": "Is the truck horn making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01021", "question": "Is the plastic bag making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01179", "question": "Is the motorcycle engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02204", "question": "Is the baby visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01104", "question": "Is the food and oil visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00894", "question": "Is the water making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00564", "question": "Is the pepper shaker visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00192", "question": "Is the boat engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00524", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00921", "question": "Is the tree making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00265", "question": "Is the car making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00108", "question": "Is the motorbike engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00983", "question": "Is the fire truck making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00959", "question": "Is the truck making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01003", "question": "Is the telephone making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01516", "question": "Is the water making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01548", "question": "Is the character visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00783", "question": "Is the baby visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01986", "question": "Is the crow making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01092", "question": "Is the vehicle visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02160", "question": "Is the cellist making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00858", "question": "Is the horse making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01394", "question": "Is the tigers visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01902", "question": "Is the boat making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00656", "question": "Is the turbin visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00711", "question": "Is the group of kids making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01732", "question": "Is the liquid making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02168", "question": "Is the players making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00843", "question": "Is the engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01862", "question": "Is the sheep visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00730", "question": "Is the kid making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00566", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00976", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01404", "question": "Is the skateboard visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00822", "question": "Is the vehicle making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00896", "question": "Is the people visible in the video?", "answer": "Yes", "pred": "No", "method": "avcd"}
+{"id": "01686", "question": "Is the parrot making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01666", "question": "Is the woman visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01161", "question": "Is the cat visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02126", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00401", "question": "Is the toilet visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01890", "question": "Is the cartoon animal making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00517", "question": "Is the truck engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00477", "question": "Is the car engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02296", "question": "Is the birds making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00279", "question": "Is the sheep making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00397", "question": "Is the vehicles visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01402", "question": "Is the bees making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00426", "question": "Is the air ventilation system making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00129", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01842", "question": "Is the game making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00786", "question": "Is the car door visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00277", "question": "Is the clock making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00030", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00307", "question": "Is the child making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01011", "question": "Is the dog making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01193", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00856", "question": "Is the horse making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01320", "question": "Is the instrument making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01420", "question": "Is the machine visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00208", "question": "Is the guitar making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01912", "question": "Is the children making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01029", "question": "Is the goat making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00532", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01750", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01994", "question": "Is the coin making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01932", "question": "Is the motorcycle visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00787", "question": "Is the baby making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00925", "question": "Is the man making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00309", "question": "Is the woman visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01904", "question": "Is the blue bottle making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00621", "question": "Is the bus engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01814", "question": "Is the music making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00719", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "02200", "question": "Is the bicycle visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00087", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01332", "question": "Is the person visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00854", "question": "Is the sewing machine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01662", "question": "Is the water visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01584", "question": "Is the talking girl visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01996", "question": "Is the man visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01502", "question": "Is the woman visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01288", "question": "Is the box making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01622", "question": "Is the bees visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00060", "question": "Is the water visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00687", "question": "Is the children making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01560", "question": "Is the woman making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00008", "question": "Is the engine making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00439", "question": "Is the horse visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01084", "question": "Is the dog visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "00066", "question": "Is the coo clock visible in the video?", "answer": "Yes", "pred": "Yes", "method": "avcd"}
+{"id": "01231", "question": "Is the camera making sound in the audio?", "answer": "Yes", "pred": "Yes", "method": "avcd"}

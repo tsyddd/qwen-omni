@@ -1,0 +1,38 @@
+{
+  "base": {
+    "total": 343,
+    "correct": 226,
+    "accuracy": 0.6588921282798834,
+    "invalid_pred": 0,
+    "yes_total": 173,
+    "yes_correct": 167,
+    "yes_acc": 0.9653179190751445,
+    "no_total": 170,
+    "no_correct": 59,
+    "no_acc": 0.34705882352941175
+  },
+  "avcd": {
+    "total": 343,
+    "correct": 209,
+    "accuracy": 0.60932944606414,
+    "invalid_pred": 0,
+    "yes_total": 173,
+    "yes_correct": 170,
+    "yes_acc": 0.9826589595375722,
+    "no_total": 170,
+    "no_correct": 39,
+    "no_acc": 0.22941176470588234
+  },
+  "deep-attention": {
+    "total": 343,
+    "correct": 226,
+    "accuracy": 0.6588921282798834,
+    "invalid_pred": 0,
+    "yes_total": 173,
+    "yes_correct": 167,
+    "yes_acc": 0.9653179190751445,
+    "no_total": 170,
+    "no_correct": 59,
+    "no_acc": 0.34705882352941175
+  }
+}

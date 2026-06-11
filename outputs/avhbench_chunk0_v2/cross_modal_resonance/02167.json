@@ -1,0 +1,2885 @@
+{
+  "prompt": "Describe the audio and video.",
+  "rows": [
+    {
+      "layer": 0,
+      "head": 0,
+      "resonance": 0.45835208892822266
+    },
+    {
+      "layer": 0,
+      "head": 1,
+      "resonance": 0.4481562077999115
+    },
+    {
+      "layer": 0,
+      "head": 2,
+      "resonance": 0.3086731433868408
+    },
+    {
+      "layer": 0,
+      "head": 3,
+      "resonance": 0.42117422819137573
+    },
+    {
+      "layer": 0,
+      "head": 4,
+      "resonance": 0.4269413948059082
+    },
+    {
+      "layer": 0,
+      "head": 5,
+      "resonance": 0.3512759804725647
+    },
+    {
+      "layer": 0,
+      "head": 6,
+      "resonance": 0.42576953768730164
+    },
+    {
+      "layer": 0,
+      "head": 7,
+      "resonance": 0.4448812007904053
+    },
+    {
+      "layer": 0,
+      "head": 8,
+      "resonance": 0.42054104804992676
+    },
+    {
+      "layer": 0,
+      "head": 9,
+      "resonance": 0.42904266715049744
+    },
+    {
+      "layer": 0,
+      "head": 10,
+      "resonance": 0.39478713274002075
+    },
+    {
+      "layer": 0,
+      "head": 11,
+      "resonance": 0.2762106955051422
+    },
+    {
+      "layer": 0,
+      "head": 12,
+      "resonance": 0.3238137364387512
+    },
+    {
+      "layer": 0,
+      "head": 13,
+      "resonance": 0.4748079180717468
+    },
+    {
+      "layer": 0,
+      "head": 14,
+      "resonance": 0.3131004571914673
+    },
+    {
+      "layer": 0,
+      "head": 15,
+      "resonance": 0.4642993211746216
+    },
+    {
+      "layer": 1,
+      "head": 0,
+      "resonance": 0.6296511292457581
+    },
+    {
+      "layer": 1,
+      "head": 1,
+      "resonance": 0.5856318473815918
+    },
+    {
+      "layer": 1,
+      "head": 2,
+      "resonance": 0.6263779401779175
+    },
+    {
+      "layer": 1,
+      "head": 3,
+      "resonance": 0.556140661239624
+    },
+    {
+      "layer": 1,
+      "head": 4,
+      "resonance": 0.6227562427520752
+    },
+    {
+      "layer": 1,
+      "head": 5,
+      "resonance": 0.5406474471092224
+    },
+    {
+      "layer": 1,
+      "head": 6,
+      "resonance": 0.6336846947669983
+    },
+    {
+      "layer": 1,
+      "head": 7,
+      "resonance": 0.4962284564971924
+    },
+    {
+      "layer": 1,
+      "head": 8,
+      "resonance": 0.541209876537323
+    },
+    {
+      "layer": 1,
+      "head": 9,
+      "resonance": 0.6249693632125854
+    },
+    {
+      "layer": 1,
+      "head": 10,
+      "resonance": 0.5952484607696533
+    },
+    {
+      "layer": 1,
+      "head": 11,
+      "resonance": 0.6438069939613342
+    },
+    {
+      "layer": 1,
+      "head": 12,
+      "resonance": 0.6620874404907227
+    },
+    {
+      "layer": 1,
+      "head": 13,
+      "resonance": 0.5627389550209045
+    },
+    {
+      "layer": 1,
+      "head": 14,
+      "resonance": 0.648422122001648
+    },
+    {
+      "layer": 1,
+      "head": 15,
+      "resonance": 0.4350239634513855
+    },
+    {
+      "layer": 2,
+      "head": 0,
+      "resonance": 0.5156654119491577
+    },
+    {
+      "layer": 2,
+      "head": 1,
+      "resonance": 0.5517891645431519
+    },
+    {
+      "layer": 2,
+      "head": 2,
+      "resonance": 0.5784146785736084
+    },
+    {
+      "layer": 2,
+      "head": 3,
+      "resonance": 0.6261107921600342
+    },
+    {
+      "layer": 2,
+      "head": 4,
+      "resonance": 0.5583198070526123
+    },
+    {
+      "layer": 2,
+      "head": 5,
+      "resonance": 0.6321226358413696
+    },
+    {
+      "layer": 2,
+      "head": 6,
+      "resonance": 0.527116060256958
+    },
+    {
+      "layer": 2,
+      "head": 7,
+      "resonance": 0.5922098755836487
+    },
+    {
+      "layer": 2,
+      "head": 8,
+      "resonance": 0.6060923933982849
+    },
+    {
+      "layer": 2,
+      "head": 9,
+      "resonance": 0.65202796459198
+    },
+    {
+      "layer": 2,
+      "head": 10,
+      "resonance": 0.6160339117050171
+    },
+    {
+      "layer": 2,
+      "head": 11,
+      "resonance": 0.6029497385025024
+    },
+    {
+      "layer": 2,
+      "head": 12,
+      "resonance": 0.6468111276626587
+    },
+    {
+      "layer": 2,
+      "head": 13,
+      "resonance": 0.6053993701934814
+    },
+    {
+      "layer": 2,
+      "head": 14,
+      "resonance": 0.6095700263977051
+    },
+    {
+      "layer": 2,
+      "head": 15,
+      "resonance": 0.6267658472061157
+    },
+    {
+      "layer": 3,
+      "head": 0,
+      "resonance": 0.4521399140357971
+    },
+    {
+      "layer": 3,
+      "head": 1,
+      "resonance": 0.5670913457870483
+    },
+    {
+      "layer": 3,
+      "head": 2,
+      "resonance": 0.5087719559669495
+    },
+    {
+      "layer": 3,
+      "head": 3,
+      "resonance": 0.5216972231864929
+    },
+    {
+      "layer": 3,
+      "head": 4,
+      "resonance": 0.5846396684646606
+    },
+    {
+      "layer": 3,
+      "head": 5,
+      "resonance": 0.543503999710083
+    },
+    {
+      "layer": 3,
+      "head": 6,
+      "resonance": 0.505217432975769
+    },
+    {
+      "layer": 3,
+      "head": 7,
+      "resonance": 0.6257146596908569
+    },
+    {
+      "layer": 3,
+      "head": 8,
+      "resonance": 0.5824033617973328
+    },
+    {
+      "layer": 3,
+      "head": 9,
+      "resonance": 0.5442983508110046
+    },
+    {
+      "layer": 3,
+      "head": 10,
+      "resonance": 0.5379643440246582
+    },
+    {
+      "layer": 3,
+      "head": 11,
+      "resonance": 0.5373941659927368
+    },
+    {
+      "layer": 3,
+      "head": 12,
+      "resonance": 0.5505203008651733
+    },
+    {
+      "layer": 3,
+      "head": 13,
+      "resonance": 0.6305046677589417
+    },
+    {
+      "layer": 3,
+      "head": 14,
+      "resonance": 0.5527808666229248
+    },
+    {
+      "layer": 3,
+      "head": 15,
+      "resonance": 0.5696823596954346
+    },
+    {
+      "layer": 4,
+      "head": 0,
+      "resonance": 0.4810749888420105
+    },
+    {
+      "layer": 4,
+      "head": 1,
+      "resonance": 0.5213947892189026
+    },
+    {
+      "layer": 4,
+      "head": 2,
+      "resonance": 0.5808011889457703
+    },
+    {
+      "layer": 4,
+      "head": 3,
+      "resonance": 0.4533439874649048
+    },
+    {
+      "layer": 4,
+      "head": 4,
+      "resonance": 0.5472730994224548
+    },
+    {
+      "layer": 4,
+      "head": 5,
+      "resonance": 0.584946870803833
+    },
+    {
+      "layer": 4,
+      "head": 6,
+      "resonance": 0.6067317724227905
+    },
+    {
+      "layer": 4,
+      "head": 7,
+      "resonance": 0.5535605549812317
+    },
+    {
+      "layer": 4,
+      "head": 8,
+      "resonance": 0.5495662093162537
+    },
+    {
+      "layer": 4,
+      "head": 9,
+      "resonance": 0.6236331462860107
+    },
+    {
+      "layer": 4,
+      "head": 10,
+      "resonance": 0.5598592758178711
+    },
+    {
+      "layer": 4,
+      "head": 11,
+      "resonance": 0.5761037468910217
+    },
+    {
+      "layer": 4,
+      "head": 12,
+      "resonance": 0.5257506370544434
+    },
+    {
+      "layer": 4,
+      "head": 13,
+      "resonance": 0.44893234968185425
+    },
+    {
+      "layer": 4,
+      "head": 14,
+      "resonance": 0.4338889718055725
+    },
+    {
+      "layer": 4,
+      "head": 15,
+      "resonance": 0.5921645164489746
+    },
+    {
+      "layer": 5,
+      "head": 0,
+      "resonance": 0.6010594367980957
+    },
+    {
+      "layer": 5,
+      "head": 1,
+      "resonance": 0.5451376438140869
+    },
+    {
+      "layer": 5,
+      "head": 2,
+      "resonance": 0.5765302777290344
+    },
+    {
+      "layer": 5,
+      "head": 3,
+      "resonance": 0.6084346771240234
+    },
+    {
+      "layer": 5,
+      "head": 4,
+      "resonance": 0.5988553166389465
+    },
+    {
+      "layer": 5,
+      "head": 5,
+      "resonance": 0.5094223618507385
+    },
+    {
+      "layer": 5,
+      "head": 6,
+      "resonance": 0.5384460091590881
+    },
+    {
+      "layer": 5,
+      "head": 7,
+      "resonance": 0.6180084347724915
+    },
+    {
+      "layer": 5,
+      "head": 8,
+      "resonance": 0.6048703789710999
+    },
+    {
+      "layer": 5,
+      "head": 9,
+      "resonance": 0.5494670867919922
+    },
+    {
+      "layer": 5,
+      "head": 10,
+      "resonance": 0.5446177124977112
+    },
+    {
+      "layer": 5,
+      "head": 11,
+      "resonance": 0.5598586201667786
+    },
+    {
+      "layer": 5,
+      "head": 12,
+      "resonance": 0.620821475982666
+    },
+    {
+      "layer": 5,
+      "head": 13,
+      "resonance": 0.6084572076797485
+    },
+    {
+      "layer": 5,
+      "head": 14,
+      "resonance": 0.5670902729034424
+    },
+    {
+      "layer": 5,
+      "head": 15,
+      "resonance": 0.6167632341384888
+    },
+    {
+      "layer": 6,
+      "head": 0,
+      "resonance": 0.5228477716445923
+    },
+    {
+      "layer": 6,
+      "head": 1,
+      "resonance": 0.40937739610671997
+    },
+    {
+      "layer": 6,
+      "head": 2,
+      "resonance": 0.5864079594612122
+    },
+    {
+      "layer": 6,
+      "head": 3,
+      "resonance": 0.628918468952179
+    },
+    {
+      "layer": 6,
+      "head": 4,
+      "resonance": 0.5685583353042603
+    },
+    {
+      "layer": 6,
+      "head": 5,
+      "resonance": 0.48353123664855957
+    },
+    {
+      "layer": 6,
+      "head": 6,
+      "resonance": 0.49572113156318665
+    },
+    {
+      "layer": 6,
+      "head": 7,
+      "resonance": 0.616644561290741
+    },
+    {
+      "layer": 6,
+      "head": 8,
+      "resonance": 0.6204801797866821
+    },
+    {
+      "layer": 6,
+      "head": 9,
+      "resonance": 0.5674482583999634
+    },
+    {
+      "layer": 6,
+      "head": 10,
+      "resonance": 0.5947047472000122
+    },
+    {
+      "layer": 6,
+      "head": 11,
+      "resonance": 0.6275274753570557
+    },
+    {
+      "layer": 6,
+      "head": 12,
+      "resonance": 0.5125679969787598
+    },
+    {
+      "layer": 6,
+      "head": 13,
+      "resonance": 0.6167123317718506
+    },
+    {
+      "layer": 6,
+      "head": 14,
+      "resonance": 0.6310697197914124
+    },
+    {
+      "layer": 6,
+      "head": 15,
+      "resonance": 0.5810571908950806
+    },
+    {
+      "layer": 7,
+      "head": 0,
+      "resonance": 0.6342564821243286
+    },
+    {
+      "layer": 7,
+      "head": 1,
+      "resonance": 0.5686642527580261
+    },
+    {
+      "layer": 7,
+      "head": 2,
+      "resonance": 0.6052595973014832
+    },
+    {
+      "layer": 7,
+      "head": 3,
+      "resonance": 0.606562614440918
+    },
+    {
+      "layer": 7,
+      "head": 4,
+      "resonance": 0.6067707538604736
+    },
+    {
+      "layer": 7,
+      "head": 5,
+      "resonance": 0.5907386541366577
+    },
+    {
+      "layer": 7,
+      "head": 6,
+      "resonance": 0.4687795639038086
+    },
+    {
+      "layer": 7,
+      "head": 7,
+      "resonance": 0.6002289056777954
+    },
+    {
+      "layer": 7,
+      "head": 8,
+      "resonance": 0.41707637906074524
+    },
+    {
+      "layer": 7,
+      "head": 9,
+      "resonance": 0.6041198372840881
+    },
+    {
+      "layer": 7,
+      "head": 10,
+      "resonance": 0.5694609880447388
+    },
+    {
+      "layer": 7,
+      "head": 11,
+      "resonance": 0.6122192144393921
+    },
+    {
+      "layer": 7,
+      "head": 12,
+      "resonance": 0.5975331664085388
+    },
+    {
+      "layer": 7,
+      "head": 13,
+      "resonance": 0.5803543329238892
+    },
+    {
+      "layer": 7,
+      "head": 14,
+      "resonance": 0.61055988073349
+    },
+    {
+      "layer": 7,
+      "head": 15,
+      "resonance": 0.6221712827682495
+    },
+    {
+      "layer": 8,
+      "head": 0,
+      "resonance": 0.5749805569648743
+    },
+    {
+      "layer": 8,
+      "head": 1,
+      "resonance": 0.4566897749900818
+    },
+    {
+      "layer": 8,
+      "head": 2,
+      "resonance": 0.6061710119247437
+    },
+    {
+      "layer": 8,
+      "head": 3,
+      "resonance": 0.6049536466598511
+    },
+    {
+      "layer": 8,
+      "head": 4,
+      "resonance": 0.5009037852287292
+    },
+    {
+      "layer": 8,
+      "head": 5,
+      "resonance": 0.5300817489624023
+    },
+    {
+      "layer": 8,
+      "head": 6,
+      "resonance": 0.5955877304077148
+    },
+    {
+      "layer": 8,
+      "head": 7,
+      "resonance": 0.5193185806274414
+    },
+    {
+      "layer": 8,
+      "head": 8,
+      "resonance": 0.5036222338676453
+    },
+    {
+      "layer": 8,
+      "head": 9,
+      "resonance": 0.5513417720794678
+    },
+    {
+      "layer": 8,
+      "head": 10,
+      "resonance": 0.4968082308769226
+    },
+    {
+      "layer": 8,
+      "head": 11,
+      "resonance": 0.5321545600891113
+    },
+    {
+      "layer": 8,
+      "head": 12,
+      "resonance": 0.5069717764854431
+    },
+    {
+      "layer": 8,
+      "head": 13,
+      "resonance": 0.48737937211990356
+    },
+    {
+      "layer": 8,
+      "head": 14,
+      "resonance": 0.6050735712051392
+    },
+    {
+      "layer": 8,
+      "head": 15,
+      "resonance": 0.5069080591201782
+    },
+    {
+      "layer": 9,
+      "head": 0,
+      "resonance": 0.6218446493148804
+    },
+    {
+      "layer": 9,
+      "head": 1,
+      "resonance": 0.586550235748291
+    },
+    {
+      "layer": 9,
+      "head": 2,
+      "resonance": 0.4361076056957245
+    },
+    {
+      "layer": 9,
+      "head": 3,
+      "resonance": 0.5959947109222412
+    },
+    {
+      "layer": 9,
+      "head": 4,
+      "resonance": 0.5960672497749329
+    },
+    {
+      "layer": 9,
+      "head": 5,
+      "resonance": 0.5781470537185669
+    },
+    {
+      "layer": 9,
+      "head": 6,
+      "resonance": 0.5227606296539307
+    },
+    {
+      "layer": 9,
+      "head": 7,
+      "resonance": 0.4965056777000427
+    },
+    {
+      "layer": 9,
+      "head": 8,
+      "resonance": 0.4514632821083069
+    },
+    {
+      "layer": 9,
+      "head": 9,
+      "resonance": 0.6665292978286743
+    },
+    {
+      "layer": 9,
+      "head": 10,
+      "resonance": 0.3969497084617615
+    },
+    {
+      "layer": 9,
+      "head": 11,
+      "resonance": 0.6189947724342346
+    },
+    {
+      "layer": 9,
+      "head": 12,
+      "resonance": 0.4087832570075989
+    },
+    {
+      "layer": 9,
+      "head": 13,
+      "resonance": 0.4924064874649048
+    },
+    {
+      "layer": 9,
+      "head": 14,
+      "resonance": 0.4916231036186218
+    },
+    {
+      "layer": 9,
+      "head": 15,
+      "resonance": 0.6659465432167053
+    },
+    {
+      "layer": 10,
+      "head": 0,
+      "resonance": 0.5370576977729797
+    },
+    {
+      "layer": 10,
+      "head": 1,
+      "resonance": 0.5441248416900635
+    },
+    {
+      "layer": 10,
+      "head": 2,
+      "resonance": 0.5568615198135376
+    },
+    {
+      "layer": 10,
+      "head": 3,
+      "resonance": 0.6609187722206116
+    },
+    {
+      "layer": 10,
+      "head": 4,
+      "resonance": 0.6116343140602112
+    },
+    {
+      "layer": 10,
+      "head": 5,
+      "resonance": 0.7089396715164185
+    },
+    {
+      "layer": 10,
+      "head": 6,
+      "resonance": 0.5218498110771179
+    },
+    {
+      "layer": 10,
+      "head": 7,
+      "resonance": 0.6689504384994507
+    },
+    {
+      "layer": 10,
+      "head": 8,
+      "resonance": 0.6804619431495667
+    },
+    {
+      "layer": 10,
+      "head": 9,
+      "resonance": 0.6168557405471802
+    },
+    {
+      "layer": 10,
+      "head": 10,
+      "resonance": 0.7008336782455444
+    },
+    {
+      "layer": 10,
+      "head": 11,
+      "resonance": 0.655306875705719
+    },
+    {
+      "layer": 10,
+      "head": 12,
+      "resonance": 0.5078204274177551
+    },
+    {
+      "layer": 10,
+      "head": 13,
+      "resonance": 0.6936963796615601
+    },
+    {
+      "layer": 10,
+      "head": 14,
+      "resonance": 0.6802618503570557
+    },
+    {
+      "layer": 10,
+      "head": 15,
+      "resonance": 0.5827262997627258
+    },
+    {
+      "layer": 11,
+      "head": 0,
+      "resonance": 0.6936504244804382
+    },
+    {
+      "layer": 11,
+      "head": 1,
+      "resonance": 0.684217095375061
+    },
+    {
+      "layer": 11,
+      "head": 2,
+      "resonance": 0.7342113852500916
+    },
+    {
+      "layer": 11,
+      "head": 3,
+      "resonance": 0.7441932559013367
+    },
+    {
+      "layer": 11,
+      "head": 4,
+      "resonance": 0.7233471870422363
+    },
+    {
+      "layer": 11,
+      "head": 5,
+      "resonance": 0.6762385368347168
+    },
+    {
+      "layer": 11,
+      "head": 6,
+      "resonance": 0.6798580288887024
+    },
+    {
+      "layer": 11,
+      "head": 7,
+      "resonance": 0.6758595108985901
+    },
+    {
+      "layer": 11,
+      "head": 8,
+      "resonance": 0.7154510617256165
+    },
+    {
+      "layer": 11,
+      "head": 9,
+      "resonance": 0.43339261412620544
+    },
+    {
+      "layer": 11,
+      "head": 10,
+      "resonance": 0.694989025592804
+    },
+    {
+      "layer": 11,
+      "head": 11,
+      "resonance": 0.5616495013237
+    },
+    {
+      "layer": 11,
+      "head": 12,
+      "resonance": 0.704736590385437
+    },
+    {
+      "layer": 11,
+      "head": 13,
+      "resonance": 0.7276524901390076
+    },
+    {
+      "layer": 11,
+      "head": 14,
+      "resonance": 0.6949191093444824
+    },
+    {
+      "layer": 11,
+      "head": 15,
+      "resonance": 0.7408040761947632
+    },
+    {
+      "layer": 12,
+      "head": 0,
+      "resonance": 0.7388170957565308
+    },
+    {
+      "layer": 12,
+      "head": 1,
+      "resonance": 0.7197003960609436
+    },
+    {
+      "layer": 12,
+      "head": 2,
+      "resonance": 0.7183029055595398
+    },
+    {
+      "layer": 12,
+      "head": 3,
+      "resonance": 0.542616605758667
+    },
+    {
+      "layer": 12,
+      "head": 4,
+      "resonance": 0.6997038125991821
+    },
+    {
+      "layer": 12,
+      "head": 5,
+      "resonance": 0.7074627876281738
+    },
+    {
+      "layer": 12,
+      "head": 6,
+      "resonance": 0.6868749260902405
+    },
+    {
+      "layer": 12,
+      "head": 7,
+      "resonance": 0.7061602473258972
+    },
+    {
+      "layer": 12,
+      "head": 8,
+      "resonance": 0.6419104933738708
+    },
+    {
+      "layer": 12,
+      "head": 9,
+      "resonance": 0.6993361711502075
+    },
+    {
+      "layer": 12,
+      "head": 10,
+      "resonance": 0.40800726413726807
+    },
+    {
+      "layer": 12,
+      "head": 11,
+      "resonance": 0.6204764246940613
+    },
+    {
+      "layer": 12,
+      "head": 12,
+      "resonance": 0.719285249710083
+    },
+    {
+      "layer": 12,
+      "head": 13,
+      "resonance": 0.7101365327835083
+    },
+    {
+      "layer": 12,
+      "head": 14,
+      "resonance": 0.7340044975280762
+    },
+    {
+      "layer": 12,
+      "head": 15,
+      "resonance": 0.7072108387947083
+    },
+    {
+      "layer": 13,
+      "head": 0,
+      "resonance": 0.7278904914855957
+    },
+    {
+      "layer": 13,
+      "head": 1,
+      "resonance": 0.6487048268318176
+    },
+    {
+      "layer": 13,
+      "head": 2,
+      "resonance": 0.670381486415863
+    },
+    {
+      "layer": 13,
+      "head": 3,
+      "resonance": 0.7421263456344604
+    },
+    {
+      "layer": 13,
+      "head": 4,
+      "resonance": 0.7412430047988892
+    },
+    {
+      "layer": 13,
+      "head": 5,
+      "resonance": 0.7423690557479858
+    },
+    {
+      "layer": 13,
+      "head": 6,
+      "resonance": 0.7264171242713928
+    },
+    {
+      "layer": 13,
+      "head": 7,
+      "resonance": 0.7054737210273743
+    },
+    {
+      "layer": 13,
+      "head": 8,
+      "resonance": 0.6382732391357422
+    },
+    {
+      "layer": 13,
+      "head": 9,
+      "resonance": 0.5236716866493225
+    },
+    {
+      "layer": 13,
+      "head": 10,
+      "resonance": 0.610779881477356
+    },
+    {
+      "layer": 13,
+      "head": 11,
+      "resonance": 0.6278271675109863
+    },
+    {
+      "layer": 13,
+      "head": 12,
+      "resonance": 0.5670568943023682
+    },
+    {
+      "layer": 13,
+      "head": 13,
+      "resonance": 0.556683361530304
+    },
+    {
+      "layer": 13,
+      "head": 14,
+      "resonance": 0.7564004063606262
+    },
+    {
+      "layer": 13,
+      "head": 15,
+      "resonance": 0.674627423286438
+    },
+    {
+      "layer": 14,
+      "head": 0,
+      "resonance": 0.7321715354919434
+    },
+    {
+      "layer": 14,
+      "head": 1,
+      "resonance": 0.44085851311683655
+    },
+    {
+      "layer": 14,
+      "head": 2,
+      "resonance": 0.6051890850067139
+    },
+    {
+      "layer": 14,
+      "head": 3,
+      "resonance": 0.6547300219535828
+    },
+    {
+      "layer": 14,
+      "head": 4,
+      "resonance": 0.4085060954093933
+    },
+    {
+      "layer": 14,
+      "head": 5,
+      "resonance": 0.6271237134933472
+    },
+    {
+      "layer": 14,
+      "head": 6,
+      "resonance": 0.6565852165222168
+    },
+    {
+      "layer": 14,
+      "head": 7,
+      "resonance": 0.7212548851966858
+    },
+    {
+      "layer": 14,
+      "head": 8,
+      "resonance": 0.5705376863479614
+    },
+    {
+      "layer": 14,
+      "head": 9,
+      "resonance": 0.6141805648803711
+    },
+    {
+      "layer": 14,
+      "head": 10,
+      "resonance": 0.6329346299171448
+    },
+    {
+      "layer": 14,
+      "head": 11,
+      "resonance": 0.5226935744285583
+    },
+    {
+      "layer": 14,
+      "head": 12,
+      "resonance": 0.6431086659431458
+    },
+    {
+      "layer": 14,
+      "head": 13,
+      "resonance": 0.5372390747070312
+    },
+    {
+      "layer": 14,
+      "head": 14,
+      "resonance": 0.6428232789039612
+    },
+    {
+      "layer": 14,
+      "head": 15,
+      "resonance": 0.6449153423309326
+    },
+    {
+      "layer": 15,
+      "head": 0,
+      "resonance": 0.695125937461853
+    },
+    {
+      "layer": 15,
+      "head": 1,
+      "resonance": 0.5577489733695984
+    },
+    {
+      "layer": 15,
+      "head": 2,
+      "resonance": 0.7258826494216919
+    },
+    {
+      "layer": 15,
+      "head": 3,
+      "resonance": 0.6321170926094055
+    },
+    {
+      "layer": 15,
+      "head": 4,
+      "resonance": 0.5727527141571045
+    },
+    {
+      "layer": 15,
+      "head": 5,
+      "resonance": 0.654367983341217
+    },
+    {
+      "layer": 15,
+      "head": 6,
+      "resonance": 0.6900462508201599
+    },
+    {
+      "layer": 15,
+      "head": 7,
+      "resonance": 0.6753962635993958
+    },
+    {
+      "layer": 15,
+      "head": 8,
+      "resonance": 0.6950714588165283
+    },
+    {
+      "layer": 15,
+      "head": 9,
+      "resonance": 0.5791894793510437
+    },
+    {
+      "layer": 15,
+      "head": 10,
+      "resonance": 0.6183546781539917
+    },
+    {
+      "layer": 15,
+      "head": 11,
+      "resonance": 0.6001880764961243
+    },
+    {
+      "layer": 15,
+      "head": 12,
+      "resonance": 0.6606325507164001
+    },
+    {
+      "layer": 15,
+      "head": 13,
+      "resonance": 0.6964740753173828
+    },
+    {
+      "layer": 15,
+      "head": 14,
+      "resonance": 0.5926580429077148
+    },
+    {
+      "layer": 15,
+      "head": 15,
+      "resonance": 0.6956464052200317
+    },
+    {
+      "layer": 16,
+      "head": 0,
+      "resonance": 0.7420742511749268
+    },
+    {
+      "layer": 16,
+      "head": 1,
+      "resonance": 0.745516300201416
+    },
+    {
+      "layer": 16,
+      "head": 2,
+      "resonance": 0.5447100400924683
+    },
+    {
+      "layer": 16,
+      "head": 3,
+      "resonance": 0.7236548066139221
+    },
+    {
+      "layer": 16,
+      "head": 4,
+      "resonance": 0.7443286776542664
+    },
+    {
+      "layer": 16,
+      "head": 5,
+      "resonance": 0.7686135172843933
+    },
+    {
+      "layer": 16,
+      "head": 6,
+      "resonance": 0.7164670825004578
+    },
+    {
+      "layer": 16,
+      "head": 7,
+      "resonance": 0.7567119002342224
+    },
+    {
+      "layer": 16,
+      "head": 8,
+      "resonance": 0.7511893510818481
+    },
+    {
+      "layer": 16,
+      "head": 9,
+      "resonance": 0.7240321636199951
+    },
+    {
+      "layer": 16,
+      "head": 10,
+      "resonance": 0.6541581153869629
+    },
+    {
+      "layer": 16,
+      "head": 11,
+      "resonance": 0.5969400405883789
+    },
+    {
+      "layer": 16,
+      "head": 12,
+      "resonance": 0.7177717089653015
+    },
+    {
+      "layer": 16,
+      "head": 13,
+      "resonance": 0.7163636088371277
+    },
+    {
+      "layer": 16,
+      "head": 14,
+      "resonance": 0.6963441371917725
+    },
+    {
+      "layer": 16,
+      "head": 15,
+      "resonance": 0.7252130508422852
+    },
+    {
+      "layer": 17,
+      "head": 0,
+      "resonance": 0.5898151397705078
+    },
+    {
+      "layer": 17,
+      "head": 1,
+      "resonance": 0.6890661120414734
+    },
+    {
+      "layer": 17,
+      "head": 2,
+      "resonance": 0.7071501612663269
+    },
+    {
+      "layer": 17,
+      "head": 3,
+      "resonance": 0.7250930070877075
+    },
+    {
+      "layer": 17,
+      "head": 4,
+      "resonance": 0.7422950267791748
+    },
+    {
+      "layer": 17,
+      "head": 5,
+      "resonance": 0.7760822772979736
+    },
+    {
+      "layer": 17,
+      "head": 6,
+      "resonance": 0.5991347432136536
+    },
+    {
+      "layer": 17,
+      "head": 7,
+      "resonance": 0.7318587303161621
+    },
+    {
+      "layer": 17,
+      "head": 8,
+      "resonance": 0.7332149744033813
+    },
+    {
+      "layer": 17,
+      "head": 9,
+      "resonance": 0.7348730564117432
+    },
+    {
+      "layer": 17,
+      "head": 10,
+      "resonance": 0.7357325553894043
+    },
+    {
+      "layer": 17,
+      "head": 11,
+      "resonance": 0.7253647446632385
+    },
+    {
+      "layer": 17,
+      "head": 12,
+      "resonance": 0.7478004693984985
+    },
+    {
+      "layer": 17,
+      "head": 13,
+      "resonance": 0.6648538708686829
+    },
+    {
+      "layer": 17,
+      "head": 14,
+      "resonance": 0.7440735697746277
+    },
+    {
+      "layer": 17,
+      "head": 15,
+      "resonance": 0.746004581451416
+    },
+    {
+      "layer": 18,
+      "head": 0,
+      "resonance": 0.7058963775634766
+    },
+    {
+      "layer": 18,
+      "head": 1,
+      "resonance": 0.7706447243690491
+    },
+    {
+      "layer": 18,
+      "head": 2,
+      "resonance": 0.8057397603988647
+    },
+    {
+      "layer": 18,
+      "head": 3,
+      "resonance": 0.8004785776138306
+    },
+    {
+      "layer": 18,
+      "head": 4,
+      "resonance": 0.7682993412017822
+    },
+    {
+      "layer": 18,
+      "head": 5,
+      "resonance": 0.8211868405342102
+    },
+    {
+      "layer": 18,
+      "head": 6,
+      "resonance": 0.7682627439498901
+    },
+    {
+      "layer": 18,
+      "head": 7,
+      "resonance": 0.7543156147003174
+    },
+    {
+      "layer": 18,
+      "head": 8,
+      "resonance": 0.5970351099967957
+    },
+    {
+      "layer": 18,
+      "head": 9,
+      "resonance": 0.7752822637557983
+    },
+    {
+      "layer": 18,
+      "head": 10,
+      "resonance": 0.7446640133857727
+    },
+    {
+      "layer": 18,
+      "head": 11,
+      "resonance": 0.6675796508789062
+    },
+    {
+      "layer": 18,
+      "head": 12,
+      "resonance": 0.6723520755767822
+    },
+    {
+      "layer": 18,
+      "head": 13,
+      "resonance": 0.6169048547744751
+    },
+    {
+      "layer": 18,
+      "head": 14,
+      "resonance": 0.8028984665870667
+    },
+    {
+      "layer": 18,
+      "head": 15,
+      "resonance": 0.7599177360534668
+    },
+    {
+      "layer": 19,
+      "head": 0,
+      "resonance": 0.7567007541656494
+    },
+    {
+      "layer": 19,
+      "head": 1,
+      "resonance": 0.7579157948493958
+    },
+    {
+      "layer": 19,
+      "head": 2,
+      "resonance": 0.8022765517234802
+    },
+    {
+      "layer": 19,
+      "head": 3,
+      "resonance": 0.7783181071281433
+    },
+    {
+      "layer": 19,
+      "head": 4,
+      "resonance": 0.5261232256889343
+    },
+    {
+      "layer": 19,
+      "head": 5,
+      "resonance": 0.7262035608291626
+    },
+    {
+      "layer": 19,
+      "head": 6,
+      "resonance": 0.6964640021324158
+    },
+    {
+      "layer": 19,
+      "head": 7,
+      "resonance": 0.7797292470932007
+    },
+    {
+      "layer": 19,
+      "head": 8,
+      "resonance": 0.6775561571121216
+    },
+    {
+      "layer": 19,
+      "head": 9,
+      "resonance": 0.7938007116317749
+    },
+    {
+      "layer": 19,
+      "head": 10,
+      "resonance": 0.7753720283508301
+    },
+    {
+      "layer": 19,
+      "head": 11,
+      "resonance": 0.7653866410255432
+    },
+    {
+      "layer": 19,
+      "head": 12,
+      "resonance": 0.6907562017440796
+    },
+    {
+      "layer": 19,
+      "head": 13,
+      "resonance": 0.6517006158828735
+    },
+    {
+      "layer": 19,
+      "head": 14,
+      "resonance": 0.743359386920929
+    },
+    {
+      "layer": 19,
+      "head": 15,
+      "resonance": 0.770855724811554
+    },
+    {
+      "layer": 20,
+      "head": 0,
+      "resonance": 0.8082684278488159
+    },
+    {
+      "layer": 20,
+      "head": 1,
+      "resonance": 0.7228020429611206
+    },
+    {
+      "layer": 20,
+      "head": 2,
+      "resonance": 0.7390350699424744
+    },
+    {
+      "layer": 20,
+      "head": 3,
+      "resonance": 0.6863186359405518
+    },
+    {
+      "layer": 20,
+      "head": 4,
+      "resonance": 0.8274493217468262
+    },
+    {
+      "layer": 20,
+      "head": 5,
+      "resonance": 0.7861347794532776
+    },
+    {
+      "layer": 20,
+      "head": 6,
+      "resonance": 0.8037902116775513
+    },
+    {
+      "layer": 20,
+      "head": 7,
+      "resonance": 0.7643885612487793
+    },
+    {
+      "layer": 20,
+      "head": 8,
+      "resonance": 0.8243733048439026
+    },
+    {
+      "layer": 20,
+      "head": 9,
+      "resonance": 0.7589064240455627
+    },
+    {
+      "layer": 20,
+      "head": 10,
+      "resonance": 0.8329944014549255
+    },
+    {
+      "layer": 20,
+      "head": 11,
+      "resonance": 0.7375621199607849
+    },
+    {
+      "layer": 20,
+      "head": 12,
+      "resonance": 0.7749028205871582
+    },
+    {
+      "layer": 20,
+      "head": 13,
+      "resonance": 0.7871721386909485
+    },
+    {
+      "layer": 20,
+      "head": 14,
+      "resonance": 0.8055866360664368
+    },
+    {
+      "layer": 20,
+      "head": 15,
+      "resonance": 0.8012433648109436
+    },
+    {
+      "layer": 21,
+      "head": 0,
+      "resonance": 0.7895576357841492
+    },
+    {
+      "layer": 21,
+      "head": 1,
+      "resonance": 0.7255170345306396
+    },
+    {
+      "layer": 21,
+      "head": 2,
+      "resonance": 0.7534454464912415
+    },
+    {
+      "layer": 21,
+      "head": 3,
+      "resonance": 0.7852007150650024
+    },
+    {
+      "layer": 21,
+      "head": 4,
+      "resonance": 0.760941207408905
+    },
+    {
+      "layer": 21,
+      "head": 5,
+      "resonance": 0.7981668710708618
+    },
+    {
+      "layer": 21,
+      "head": 6,
+      "resonance": 0.797485888004303
+    },
+    {
+      "layer": 21,
+      "head": 7,
+      "resonance": 0.807008683681488
+    },
+    {
+      "layer": 21,
+      "head": 8,
+      "resonance": 0.6084969639778137
+    },
+    {
+      "layer": 21,
+      "head": 9,
+      "resonance": 0.807731568813324
+    },
+    {
+      "layer": 21,
+      "head": 10,
+      "resonance": 0.7862233519554138
+    },
+    {
+      "layer": 21,
+      "head": 11,
+      "resonance": 0.7984381914138794
+    },
+    {
+      "layer": 21,
+      "head": 12,
+      "resonance": 0.7881559133529663
+    },
+    {
+      "layer": 21,
+      "head": 13,
+      "resonance": 0.6231104135513306
+    },
+    {
+      "layer": 21,
+      "head": 14,
+      "resonance": 0.7913845181465149
+    },
+    {
+      "layer": 21,
+      "head": 15,
+      "resonance": 0.7288843393325806
+    },
+    {
+      "layer": 22,
+      "head": 0,
+      "resonance": 0.7588760852813721
+    },
+    {
+      "layer": 22,
+      "head": 1,
+      "resonance": 0.7702937722206116
+    },
+    {
+      "layer": 22,
+      "head": 2,
+      "resonance": 0.6676894426345825
+    },
+    {
+      "layer": 22,
+      "head": 3,
+      "resonance": 0.5699091553688049
+    },
+    {
+      "layer": 22,
+      "head": 4,
+      "resonance": 0.709241509437561
+    },
+    {
+      "layer": 22,
+      "head": 5,
+      "resonance": 0.6788973212242126
+    },
+    {
+      "layer": 22,
+      "head": 6,
+      "resonance": 0.7262430191040039
+    },
+    {
+      "layer": 22,
+      "head": 7,
+      "resonance": 0.738521933555603
+    },
+    {
+      "layer": 22,
+      "head": 8,
+      "resonance": 0.7736791968345642
+    },
+    {
+      "layer": 22,
+      "head": 9,
+      "resonance": 0.7839678525924683
+    },
+    {
+      "layer": 22,
+      "head": 10,
+      "resonance": 0.7932578325271606
+    },
+    {
+      "layer": 22,
+      "head": 11,
+      "resonance": 0.800025224685669
+    },
+    {
+      "layer": 22,
+      "head": 12,
+      "resonance": 0.7596725225448608
+    },
+    {
+      "layer": 22,
+      "head": 13,
+      "resonance": 0.7711323499679565
+    },
+    {
+      "layer": 22,
+      "head": 14,
+      "resonance": 0.7806326746940613
+    },
+    {
+      "layer": 22,
+      "head": 15,
+      "resonance": 0.7584042549133301
+    },
+    {
+      "layer": 23,
+      "head": 0,
+      "resonance": 0.7431222200393677
+    },
+    {
+      "layer": 23,
+      "head": 1,
+      "resonance": 0.7293286323547363
+    },
+    {
+      "layer": 23,
+      "head": 2,
+      "resonance": 0.7962375283241272
+    },
+    {
+      "layer": 23,
+      "head": 3,
+      "resonance": 0.7730806469917297
+    },
+    {
+      "layer": 23,
+      "head": 4,
+      "resonance": 0.7900722026824951
+    },
+    {
+      "layer": 23,
+      "head": 5,
+      "resonance": 0.7800370454788208
+    },
+    {
+      "layer": 23,
+      "head": 6,
+      "resonance": 0.7442998290061951
+    },
+    {
+      "layer": 23,
+      "head": 7,
+      "resonance": 0.7246987819671631
+    },
+    {
+      "layer": 23,
+      "head": 8,
+      "resonance": 0.6486964821815491
+    },
+    {
+      "layer": 23,
+      "head": 9,
+      "resonance": 0.7310510277748108
+    },
+    {
+      "layer": 23,
+      "head": 10,
+      "resonance": 0.4963616728782654
+    },
+    {
+      "layer": 23,
+      "head": 11,
+      "resonance": 0.7793123126029968
+    },
+    {
+      "layer": 23,
+      "head": 12,
+      "resonance": 0.7399773597717285
+    },
+    {
+      "layer": 23,
+      "head": 13,
+      "resonance": 0.7363024353981018
+    },
+    {
+      "layer": 23,
+      "head": 14,
+      "resonance": 0.8274291157722473
+    },
+    {
+      "layer": 23,
+      "head": 15,
+      "resonance": 0.7913549542427063
+    },
+    {
+      "layer": 24,
+      "head": 0,
+      "resonance": 0.7750887870788574
+    },
+    {
+      "layer": 24,
+      "head": 1,
+      "resonance": 0.7840350270271301
+    },
+    {
+      "layer": 24,
+      "head": 2,
+      "resonance": 0.5919560194015503
+    },
+    {
+      "layer": 24,
+      "head": 3,
+      "resonance": 0.7704132795333862
+    },
+    {
+      "layer": 24,
+      "head": 4,
+      "resonance": 0.776564359664917
+    },
+    {
+      "layer": 24,
+      "head": 5,
+      "resonance": 0.7057567238807678
+    },
+    {
+      "layer": 24,
+      "head": 6,
+      "resonance": 0.7366424798965454
+    },
+    {
+      "layer": 24,
+      "head": 7,
+      "resonance": 0.6855944395065308
+    },
+    {
+      "layer": 24,
+      "head": 8,
+      "resonance": 0.7473997473716736
+    },
+    {
+      "layer": 24,
+      "head": 9,
+      "resonance": 0.5323688983917236
+    },
+    {
+      "layer": 24,
+      "head": 10,
+      "resonance": 0.736636221408844
+    },
+    {
+      "layer": 24,
+      "head": 11,
+      "resonance": 0.783777117729187
+    },
+    {
+      "layer": 24,
+      "head": 12,
+      "resonance": 0.6817978024482727
+    },
+    {
+      "layer": 24,
+      "head": 13,
+      "resonance": 0.7251413464546204
+    },
+    {
+      "layer": 24,
+      "head": 14,
+      "resonance": 0.7634113430976868
+    },
+    {
+      "layer": 24,
+      "head": 15,
+      "resonance": 0.6777795553207397
+    },
+    {
+      "layer": 25,
+      "head": 0,
+      "resonance": 0.6988680958747864
+    },
+    {
+      "layer": 25,
+      "head": 1,
+      "resonance": 0.5660932064056396
+    },
+    {
+      "layer": 25,
+      "head": 2,
+      "resonance": 0.5813809037208557
+    },
+    {
+      "layer": 25,
+      "head": 3,
+      "resonance": 0.6493294835090637
+    },
+    {
+      "layer": 25,
+      "head": 4,
+      "resonance": 0.6706449389457703
+    },
+    {
+      "layer": 25,
+      "head": 5,
+      "resonance": 0.6257320642471313
+    },
+    {
+      "layer": 25,
+      "head": 6,
+      "resonance": 0.5892407894134521
+    },
+    {
+      "layer": 25,
+      "head": 7,
+      "resonance": 0.7211683988571167
+    },
+    {
+      "layer": 25,
+      "head": 8,
+      "resonance": 0.7916127443313599
+    },
+    {
+      "layer": 25,
+      "head": 9,
+      "resonance": 0.797143280506134
+    },
+    {
+      "layer": 25,
+      "head": 10,
+      "resonance": 0.4941989481449127
+    },
+    {
+      "layer": 25,
+      "head": 11,
+      "resonance": 0.6615180969238281
+    },
+    {
+      "layer": 25,
+      "head": 12,
+      "resonance": 0.8082188367843628
+    },
+    {
+      "layer": 25,
+      "head": 13,
+      "resonance": 0.7253941297531128
+    },
+    {
+      "layer": 25,
+      "head": 14,
+      "resonance": 0.8418616056442261
+    },
+    {
+      "layer": 25,
+      "head": 15,
+      "resonance": 0.7695304751396179
+    },
+    {
+      "layer": 26,
+      "head": 0,
+      "resonance": 0.8236864805221558
+    },
+    {
+      "layer": 26,
+      "head": 1,
+      "resonance": 0.8234810829162598
+    },
+    {
+      "layer": 26,
+      "head": 2,
+      "resonance": 0.8355631232261658
+    },
+    {
+      "layer": 26,
+      "head": 3,
+      "resonance": 0.7663781046867371
+    },
+    {
+      "layer": 26,
+      "head": 4,
+      "resonance": 0.8167749643325806
+    },
+    {
+      "layer": 26,
+      "head": 5,
+      "resonance": 0.7870064973831177
+    },
+    {
+      "layer": 26,
+      "head": 6,
+      "resonance": 0.8034566640853882
+    },
+    {
+      "layer": 26,
+      "head": 7,
+      "resonance": 0.8302545547485352
+    },
+    {
+      "layer": 26,
+      "head": 8,
+      "resonance": 0.8240678906440735
+    },
+    {
+      "layer": 26,
+      "head": 9,
+      "resonance": 0.8415400981903076
+    },
+    {
+      "layer": 26,
+      "head": 10,
+      "resonance": 0.7613595128059387
+    },
+    {
+      "layer": 26,
+      "head": 11,
+      "resonance": 0.8394781351089478
+    },
+    {
+      "layer": 26,
+      "head": 12,
+      "resonance": 0.8410201072692871
+    },
+    {
+      "layer": 26,
+      "head": 13,
+      "resonance": 0.7806106209754944
+    },
+    {
+      "layer": 26,
+      "head": 14,
+      "resonance": 0.7274253368377686
+    },
+    {
+      "layer": 26,
+      "head": 15,
+      "resonance": 0.8093048930168152
+    },
+    {
+      "layer": 27,
+      "head": 0,
+      "resonance": 0.8409628868103027
+    },
+    {
+      "layer": 27,
+      "head": 1,
+      "resonance": 0.8628126978874207
+    },
+    {
+      "layer": 27,
+      "head": 2,
+      "resonance": 0.8521223664283752
+    },
+    {
+      "layer": 27,
+      "head": 3,
+      "resonance": 0.8475252389907837
+    },
+    {
+      "layer": 27,
+      "head": 4,
+      "resonance": 0.827640950679779
+    },
+    {
+      "layer": 27,
+      "head": 5,
+      "resonance": 0.8453651666641235
+    },
+    {
+      "layer": 27,
+      "head": 6,
+      "resonance": 0.8318341374397278
+    },
+    {
+      "layer": 27,
+      "head": 7,
+      "resonance": 0.7853906154632568
+    },
+    {
+      "layer": 27,
+      "head": 8,
+      "resonance": 0.7055688500404358
+    },
+    {
+      "layer": 27,
+      "head": 9,
+      "resonance": 0.8001958727836609
+    },
+    {
+      "layer": 27,
+      "head": 10,
+      "resonance": 0.836463212966919
+    },
+    {
+      "layer": 27,
+      "head": 11,
+      "resonance": 0.8331369161605835
+    },
+    {
+      "layer": 27,
+      "head": 12,
+      "resonance": 0.8204817175865173
+    },
+    {
+      "layer": 27,
+      "head": 13,
+      "resonance": 0.8410956859588623
+    },
+    {
+      "layer": 27,
+      "head": 14,
+      "resonance": 0.8334342241287231
+    },
+    {
+      "layer": 27,
+      "head": 15,
+      "resonance": 0.8228326439857483
+    },
+    {
+      "layer": 28,
+      "head": 0,
+      "resonance": 0.8482155203819275
+    },
+    {
+      "layer": 28,
+      "head": 1,
+      "resonance": 0.8394249677658081
+    },
+    {
+      "layer": 28,
+      "head": 2,
+      "resonance": 0.8363248705863953
+    },
+    {
+      "layer": 28,
+      "head": 3,
+      "resonance": 0.862799882888794
+    },
+    {
+      "layer": 28,
+      "head": 4,
+      "resonance": 0.8463773727416992
+    },
+    {
+      "layer": 28,
+      "head": 5,
+      "resonance": 0.8472931385040283
+    },
+    {
+      "layer": 28,
+      "head": 6,
+      "resonance": 0.8424010872840881
+    },
+    {
+      "layer": 28,
+      "head": 7,
+      "resonance": 0.8657436370849609
+    },
+    {
+      "layer": 28,
+      "head": 8,
+      "resonance": 0.8374924659729004
+    },
+    {
+      "layer": 28,
+      "head": 9,
+      "resonance": 0.8034255504608154
+    },
+    {
+      "layer": 28,
+      "head": 10,
+      "resonance": 0.8364506363868713
+    },
+    {
+      "layer": 28,
+      "head": 11,
+      "resonance": 0.8638760447502136
+    },
+    {
+      "layer": 28,
+      "head": 12,
+      "resonance": 0.7826186418533325
+    },
+    {
+      "layer": 28,
+      "head": 13,
+      "resonance": 0.8152062296867371
+    },
+    {
+      "layer": 28,
+      "head": 14,
+      "resonance": 0.8403065204620361
+    },
+    {
+      "layer": 28,
+      "head": 15,
+      "resonance": 0.8593530058860779
+    },
+    {
+      "layer": 29,
+      "head": 0,
+      "resonance": 0.829024612903595
+    },
+    {
+      "layer": 29,
+      "head": 1,
+      "resonance": 0.6821771264076233
+    },
+    {
+      "layer": 29,
+      "head": 2,
+      "resonance": 0.7903714179992676
+    },
+    {
+      "layer": 29,
+      "head": 3,
+      "resonance": 0.799589216709137
+    },
+    {
+      "layer": 29,
+      "head": 4,
+      "resonance": 0.8062611222267151
+    },
+    {
+      "layer": 29,
+      "head": 5,
+      "resonance": 0.8319577574729919
+    },
+    {
+      "layer": 29,
+      "head": 6,
+      "resonance": 0.7651661038398743
+    },
+    {
+      "layer": 29,
+      "head": 7,
+      "resonance": 0.8374391794204712
+    },
+    {
+      "layer": 29,
+      "head": 8,
+      "resonance": 0.8343602418899536
+    },
+    {
+      "layer": 29,
+      "head": 9,
+      "resonance": 0.836626410484314
+    },
+    {
+      "layer": 29,
+      "head": 10,
+      "resonance": 0.8530795574188232
+    },
+    {
+      "layer": 29,
+      "head": 11,
+      "resonance": 0.8551682829856873
+    },
+    {
+      "layer": 29,
+      "head": 12,
+      "resonance": 0.7911703586578369
+    },
+    {
+      "layer": 29,
+      "head": 13,
+      "resonance": 0.8154214024543762
+    },
+    {
+      "layer": 29,
+      "head": 14,
+      "resonance": 0.7782078385353088
+    },
+    {
+      "layer": 29,
+      "head": 15,
+      "resonance": 0.7293396592140198
+    },
+    {
+      "layer": 30,
+      "head": 0,
+      "resonance": 0.7241256833076477
+    },
+    {
+      "layer": 30,
+      "head": 1,
+      "resonance": 0.8154807090759277
+    },
+    {
+      "layer": 30,
+      "head": 2,
+      "resonance": 0.7238191962242126
+    },
+    {
+      "layer": 30,
+      "head": 3,
+      "resonance": 0.7012325525283813
+    },
+    {
+      "layer": 30,
+      "head": 4,
+      "resonance": 0.8144649267196655
+    },
+    {
+      "layer": 30,
+      "head": 5,
+      "resonance": 0.7288179397583008
+    },
+    {
+      "layer": 30,
+      "head": 6,
+      "resonance": 0.819453239440918
+    },
+    {
+      "layer": 30,
+      "head": 7,
+      "resonance": 0.6156362891197205
+    },
+    {
+      "layer": 30,
+      "head": 8,
+      "resonance": 0.8759605288505554
+    },
+    {
+      "layer": 30,
+      "head": 9,
+      "resonance": 0.7387101054191589
+    },
+    {
+      "layer": 30,
+      "head": 10,
+      "resonance": 0.7905340194702148
+    },
+    {
+      "layer": 30,
+      "head": 11,
+      "resonance": 0.8365669250488281
+    },
+    {
+      "layer": 30,
+      "head": 12,
+      "resonance": 0.8017717599868774
+    },
+    {
+      "layer": 30,
+      "head": 13,
+      "resonance": 0.8446183204650879
+    },
+    {
+      "layer": 30,
+      "head": 14,
+      "resonance": 0.8601184487342834
+    },
+    {
+      "layer": 30,
+      "head": 15,
+      "resonance": 0.7941761016845703
+    },
+    {
+      "layer": 31,
+      "head": 0,
+      "resonance": 0.6718085408210754
+    },
+    {
+      "layer": 31,
+      "head": 1,
+      "resonance": 0.5818113088607788
+    },
+    {
+      "layer": 31,
+      "head": 2,
+      "resonance": 0.5527791976928711
+    },
+    {
+      "layer": 31,
+      "head": 3,
+      "resonance": 0.581497073173523
+    },
+    {
+      "layer": 31,
+      "head": 4,
+      "resonance": 0.5554429292678833
+    },
+    {
+      "layer": 31,
+      "head": 5,
+      "resonance": 0.558482825756073
+    },
+    {
+      "layer": 31,
+      "head": 6,
+      "resonance": 0.574729323387146
+    },
+    {
+      "layer": 31,
+      "head": 7,
+      "resonance": 0.5815357565879822
+    },
+    {
+      "layer": 31,
+      "head": 8,
+      "resonance": 0.552665650844574
+    },
+    {
+      "layer": 31,
+      "head": 9,
+      "resonance": 0.573369562625885
+    },
+    {
+      "layer": 31,
+      "head": 10,
+      "resonance": 0.5543733835220337
+    },
+    {
+      "layer": 31,
+      "head": 11,
+      "resonance": 0.5731180906295776
+    },
+    {
+      "layer": 31,
+      "head": 12,
+      "resonance": 0.5467222332954407
+    },
+    {
+      "layer": 31,
+      "head": 13,
+      "resonance": 0.5663010478019714
+    },
+    {
+      "layer": 31,
+      "head": 14,
+      "resonance": 0.5679051280021667
+    },
+    {
+      "layer": 31,
+      "head": 15,
+      "resonance": 0.560520589351654
+    },
+    {
+      "layer": 32,
+      "head": 0,
+      "resonance": 0.5670616626739502
+    },
+    {
+      "layer": 32,
+      "head": 1,
+      "resonance": 0.5827410817146301
+    },
+    {
+      "layer": 32,
+      "head": 2,
+      "resonance": 0.584100604057312
+    },
+    {
+      "layer": 32,
+      "head": 3,
+      "resonance": 0.5845094919204712
+    },
+    {
+      "layer": 32,
+      "head": 4,
+      "resonance": 0.5899325609207153
+    },
+    {
+      "layer": 32,
+      "head": 5,
+      "resonance": 0.5979708433151245
+    },
+    {
+      "layer": 32,
+      "head": 6,
+      "resonance": 0.6166278123855591
+    },
+    {
+      "layer": 32,
+      "head": 7,
+      "resonance": 0.5857356786727905
+    },
+    {
+      "layer": 32,
+      "head": 8,
+      "resonance": 0.5961772203445435
+    },
+    {
+      "layer": 32,
+      "head": 9,
+      "resonance": 0.5925157070159912
+    },
+    {
+      "layer": 32,
+      "head": 10,
+      "resonance": 0.6078147888183594
+    },
+    {
+      "layer": 32,
+      "head": 11,
+      "resonance": 0.573578953742981
+    },
+    {
+      "layer": 32,
+      "head": 12,
+      "resonance": 0.5530818104743958
+    },
+    {
+      "layer": 32,
+      "head": 13,
+      "resonance": 0.6062400341033936
+    },
+    {
+      "layer": 32,
+      "head": 14,
+      "resonance": 0.5901350378990173
+    },
+    {
+      "layer": 32,
+      "head": 15,
+      "resonance": 0.6182438135147095
+    },
+    {
+      "layer": 33,
+      "head": 0,
+      "resonance": 0.6106892824172974
+    },
+    {
+      "layer": 33,
+      "head": 1,
+      "resonance": 0.6155214309692383
+    },
+    {
+      "layer": 33,
+      "head": 2,
+      "resonance": 0.596625804901123
+    },
+    {
+      "layer": 33,
+      "head": 3,
+      "resonance": 0.6078029870986938
+    },
+    {
+      "layer": 33,
+      "head": 4,
+      "resonance": 0.6412063837051392
+    },
+    {
+      "layer": 33,
+      "head": 5,
+      "resonance": 0.6087961196899414
+    },
+    {
+      "layer": 33,
+      "head": 6,
+      "resonance": 0.615054726600647
+    },
+    {
+      "layer": 33,
+      "head": 7,
+      "resonance": 0.6122169494628906
+    },
+    {
+      "layer": 33,
+      "head": 8,
+      "resonance": 0.6185654997825623
+    },
+    {
+      "layer": 33,
+      "head": 9,
+      "resonance": 0.6056733727455139
+    },
+    {
+      "layer": 33,
+      "head": 10,
+      "resonance": 0.632580578327179
+    },
+    {
+      "layer": 33,
+      "head": 11,
+      "resonance": 0.6130338311195374
+    },
+    {
+      "layer": 33,
+      "head": 12,
+      "resonance": 0.6169499754905701
+    },
+    {
+      "layer": 33,
+      "head": 13,
+      "resonance": 0.6091902256011963
+    },
+    {
+      "layer": 33,
+      "head": 14,
+      "resonance": 0.7109057307243347
+    },
+    {
+      "layer": 33,
+      "head": 15,
+      "resonance": 0.6024954319000244
+    },
+    {
+      "layer": 34,
+      "head": 0,
+      "resonance": 0.7818111181259155
+    },
+    {
+      "layer": 34,
+      "head": 1,
+      "resonance": 0.600208580493927
+    },
+    {
+      "layer": 34,
+      "head": 2,
+      "resonance": 0.6550396680831909
+    },
+    {
+      "layer": 34,
+      "head": 3,
+      "resonance": 0.64098060131073
+    },
+    {
+      "layer": 34,
+      "head": 4,
+      "resonance": 0.6532554030418396
+    },
+    {
+      "layer": 34,
+      "head": 5,
+      "resonance": 0.7199730277061462
+    },
+    {
+      "layer": 34,
+      "head": 6,
+      "resonance": 0.6023098826408386
+    },
+    {
+      "layer": 34,
+      "head": 7,
+      "resonance": 0.6096027493476868
+    },
+    {
+      "layer": 34,
+      "head": 8,
+      "resonance": 0.6092451214790344
+    },
+    {
+      "layer": 34,
+      "head": 9,
+      "resonance": 0.5872364044189453
+    },
+    {
+      "layer": 34,
+      "head": 10,
+      "resonance": 0.6160548329353333
+    },
+    {
+      "layer": 34,
+      "head": 11,
+      "resonance": 0.5893809795379639
+    },
+    {
+      "layer": 34,
+      "head": 12,
+      "resonance": 0.6121327877044678
+    },
+    {
+      "layer": 34,
+      "head": 13,
+      "resonance": 0.6032278537750244
+    },
+    {
+      "layer": 34,
+      "head": 14,
+      "resonance": 0.5944086909294128
+    },
+    {
+      "layer": 34,
+      "head": 15,
+      "resonance": 0.666732668876648
+    },
+    {
+      "layer": 35,
+      "head": 0,
+      "resonance": 0.239346444606781
+    },
+    {
+      "layer": 35,
+      "head": 1,
+      "resonance": 0.21854612231254578
+    },
+    {
+      "layer": 35,
+      "head": 2,
+      "resonance": 0.21369856595993042
+    },
+    {
+      "layer": 35,
+      "head": 3,
+      "resonance": 0.20538966357707977
+    },
+    {
+      "layer": 35,
+      "head": 4,
+      "resonance": 0.2994250953197479
+    },
+    {
+      "layer": 35,
+      "head": 5,
+      "resonance": 0.18378499150276184
+    },
+    {
+      "layer": 35,
+      "head": 6,
+      "resonance": 0.2470935881137848
+    },
+    {
+      "layer": 35,
+      "head": 7,
+      "resonance": 0.17828179895877838
+    },
+    {
+      "layer": 35,
+      "head": 8,
+      "resonance": 0.314454585313797
+    },
+    {
+      "layer": 35,
+      "head": 9,
+      "resonance": 0.15965013206005096
+    },
+    {
+      "layer": 35,
+      "head": 10,
+      "resonance": 0.1854376494884491
+    },
+    {
+      "layer": 35,
+      "head": 11,
+      "resonance": 0.11828041076660156
+    },
+    {
+      "layer": 35,
+      "head": 12,
+      "resonance": 0.20149211585521698
+    },
+    {
+      "layer": 35,
+      "head": 13,
+      "resonance": 0.19793245196342468
+    },
+    {
+      "layer": 35,
+      "head": 14,
+      "resonance": 0.19696831703186035
+    },
+    {
+      "layer": 35,
+      "head": 15,
+      "resonance": 0.23969411849975586
+    }
+  ]
+}
